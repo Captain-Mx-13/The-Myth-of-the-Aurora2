@@ -6,6 +6,7 @@ html, body {
 canvas {
   display: block;
   margin:auto;
+  padding-top: 40px;
 }
 
 h1{
@@ -36,6 +37,7 @@ a{
   font-family: 'Quantico', sans-serif;
   color:azure;
   padding-left: 10%; 
+  padding-bottom: 10px;
   font-weight: 700;
-  font-size:xx-large;
+  font-size:large;
 }
