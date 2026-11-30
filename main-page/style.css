@@ -6,6 +6,7 @@ html, body {
 canvas {
   display: block;
   margin:auto;
+  float: left;
 }
 
 h1{
