@@ -1,0 +1,50 @@
+html, body {
+  margin: 0;
+  padding: 0;
+  background-color:black; 
+}
+canvas {
+  display: block;
+  margin:auto;
+  padding-top: 40px;
+}
+
+h1{
+  font-family: 'Stalinist One', sans-serif;
+  text-align: left;
+  color:azure;
+  padding-top: 5%;
+  padding-left: 10%;
+  font-size: xx-large;
+}
+
+h2{
+  font-family: 'Stalinist One', sans-serif;
+  color:azure;
+  padding-top: 3%;
+  padding-left: 30%;
+  font-size: large;
+}
+
+div{
+  font-family: 'Quantico', sans-serif;
+  margin: auto;
+}
+
+p{
+  font-family: 'Quantico', sans-serif;
+  text-align: center;
+  padding-top: 15px;
+  padding-left: 20%; 
+  padding-right: 20%; 
+  color:lightgrey;
+  font-size: large;
+}
+
+a{
+  font-family: 'Quantico', sans-serif;
+  color:azure;
+  padding-left: 10%; 
+  font-weight: 700;
+  font-size:large;
+}
