@@ -1,7 +1,10 @@
-function setup() {
-  createCanvas(400, 400);
-}
+let img;
 
-function draw() {
+function setup() {
+  img = await
+    loadImage("/assets/logoDithered.png");
+  createCanvas(400, 400);
+
   background(220);
+  image(img, 0, 0);
 }

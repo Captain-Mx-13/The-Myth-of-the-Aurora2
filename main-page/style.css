@@ -5,8 +5,8 @@ html, body {
 }
 canvas {
   display: block;
-  margin:auto;
-  float: left;
+  margin: auto;
+  padding-top: 50px;
 }
 
 h1{
@@ -41,4 +41,9 @@ a{
   color:azure;
   font-weight: 700;
   font-size:xx-large;
+}
+
+.picture-test{
+  width: 200 px;
+  padding-left: 200px;
 }
