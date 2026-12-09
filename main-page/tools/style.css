@@ -21,14 +21,18 @@ h1{
 h2{
   font-family: 'Stalinist One', sans-serif;
   color:azure;
+  text-align: center;
   padding-top: 3%;
-  padding-left: 30%;
+  padding-bottom: 5px;
   font-size: large;
 }
 
 div{
   font-family: 'Quantico', sans-serif;
   margin: auto;
+  width: 800px;
+  border-color:azure; 
+  border-style: double;
 }
 
 p{
