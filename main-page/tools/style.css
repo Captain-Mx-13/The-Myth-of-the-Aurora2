@@ -54,5 +54,14 @@ a{
 }
 
 .picture-test{
-  width: 300 px;
+  display:block;
+  margin:auto;
+  width: 400px;
+  padding-top: 30px;
+}
+
+.code-tool{
+  display:block;
+  margin: auto;
+  padding-top: 40px;
 }
