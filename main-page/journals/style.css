@@ -22,13 +22,14 @@ h2{
   font-family: 'Stalinist One', sans-serif;
   color:azure;
   padding-top: 3%;
-  padding-left: 30%;
+  padding-left: 40%;
   font-size: large;
 }
 
 div{
   font-family: 'Quantico', sans-serif;
-  margin: auto;
+  margin:auto;
+  padding-left: -100px;
 }
 
 p{
@@ -47,4 +48,32 @@ a{
   padding-left: 10%; 
   font-weight: 700;
   font-size:large;
+}
+
+.image-1{
+  display:block;
+  margin: auto;
+  padding-left: 90%;
+  width: 350px;
+}
+
+.image-2{
+  display:block;
+  margin: auto;
+  padding-left: 90%;
+  width: 350px;
+}
+
+.image-3{
+  display:block;
+  margin: auto;
+  padding-left: 90%;
+  width: 350px;
+}
+
+.image-4{
+  display:block;
+  margin: auto;
+  padding-left: 90%;
+  width: 350px;
 }
