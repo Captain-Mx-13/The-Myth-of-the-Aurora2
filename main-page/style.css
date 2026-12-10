@@ -43,7 +43,8 @@ a{
   font-size:xx-large;
 }
 
-.picture-test{
-  width: 500px;
+.logo-main{
+  display:block;
+  width: 450px;
   padding-left: 200px;
 }
