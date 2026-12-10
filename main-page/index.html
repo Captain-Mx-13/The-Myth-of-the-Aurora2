@@ -15,24 +15,34 @@
     <link rel="stylesheet" type="text/css" href="style.css">
     <meta charset="utf-8" />
 
+    <style>
+      .grid-main {
+        display: grid;
+        grid-template-columns: 600px 1fr;
+        align-items: center;
+      }
+    </style>
+
   </head>
   <body>
     <main>
       <h1>Main Page</h1>
-      <nav class="menu">
-        <ul>
-          <li><a href="./ship-logs/">Ship Logs</a></li>
-          <li><a href="./journals/">Journals</a></li>
-          <li><a href="./timeline/">Timeline</a></li>
-          <li><a href="./tools/">Tools</a></li>
-          <li><a href="./artist statement/">Artist Statement</a></li>
-        </ul>
-      </nav>
+      <div class="grid-main">
+        <nav class="menu">
+          <ul>
+            <li><a href="./ship-logs/">Ship Logs</a></li>
+            <li><a href="./journals/">Journals</a></li>
+            <li><a href="./timeline/">Timeline</a></li>
+            <li><a href="./tools/">Tools</a></li>
+            <li><a href="./artist statement/">Artist Statement</a></li>
+          </ul>
+        </nav>
+        <div id="sketch-holder"></div>
+      </div>
     </main>
+    <script src="sketch.js"></script>
     <img
       class="logo-main"
       src="../assets/logoDithered.png" />
   </body>
 </html>
-
-<!--<script src="sketch.js"></script>

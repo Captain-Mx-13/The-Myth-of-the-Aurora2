@@ -6,7 +6,6 @@ html, body {
 canvas {
   display: block;
   margin: auto;
-  padding-top: 50px;
 }
 
 h1{
@@ -47,4 +46,9 @@ a{
   display:block;
   width: 450px;
   padding-left: 200px;
+}
+
+.menu{
+  display:block;
+  padding-left: 20%; 
 }
