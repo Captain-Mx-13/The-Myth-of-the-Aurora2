@@ -1,7 +1,9 @@
-function setup() {
-  createCanvas(400, 400);
-}
+let img;
 
-function draw() {
-  background(220);
+async function setup() {
+  img = await
+  loadImage('/assets/smallDithered.png');
+  createCanvas(400, 400);
+
+  image(img, 80, 40);
 }
