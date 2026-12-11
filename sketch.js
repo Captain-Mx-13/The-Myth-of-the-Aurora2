@@ -1,10 +1,12 @@
+
 function setup() {
- canvas=createCanvas(800, 400);
- canvas.parent("sketch-holder");
+  canvas=createCanvas(800, 400);
+  canvas.parent("sketch-holder");
+
+  background(0);
 }
 
 function draw() {
-  background(0);
 
   // moon
   fill(205, 205, 212);

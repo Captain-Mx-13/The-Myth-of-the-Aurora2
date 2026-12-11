@@ -1,4 +1,5 @@
 let = canvas;
+let = img; 
 
 function setup() {
   canvas = createCanvas(400, 200);
