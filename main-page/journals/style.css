@@ -67,3 +67,9 @@ a{
   padding-left: 90%;
   width: 350px;
 }
+
+.logo{
+  display:block;
+  margin:auto;
+  padding-top: 5%;
+}

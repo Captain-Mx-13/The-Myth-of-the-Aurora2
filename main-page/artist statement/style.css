@@ -20,31 +20,37 @@ h1{
 
 h2{
   font-family: 'Stalinist One', sans-serif;
+  text-align: center;
   color:azure;
   padding-top: 3%;
-  padding-left: 30%;
   font-size: large;
-}
-
-div{
-  font-family: 'Quantico', sans-serif;
-  margin: auto;
 }
 
 p{
   font-family: 'Quantico', sans-serif;
   text-align: center;
   padding-top: 15px;
-  padding-left: 20%; 
-  padding-right: 20%; 
+  padding-left: 25%; 
+  padding-right: 25%; 
   color:lightgrey;
   font-size: large;
+}
+.menu{
+  font-family: 'Quantico', sans-serif;
+  margin:auto;
+  padding-left: 35%;
 }
 
 a{
   font-family: 'Quantico', sans-serif;
-  color:azure;
-  padding-left: 10%; 
+  color:azure; 
   font-weight: 700;
+  padding-left: 10%;
   font-size:large;
+}
+
+.logo{
+  display:block;
+  margin:auto;
+  padding-top: 5%;
 }
